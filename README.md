@@ -78,7 +78,7 @@ Competitive esports tournaments generate complex, interrelated relational data s
 | :--- | :--- | :--- | :--- |
 | **Do Phuong Linh** | `V202502939` | `@username1` | **Project Lead & Database Architect** — ERD design, 3NF normalization, DDL scripts, indexing & partitioning. |
 | **Nguyen Ha My** | `V202502445` | `@username2` | **Database Logic & Security Engineer** — Stored procedures, triggers, views, MySQL RBAC users, and data seeding. |
-| **Le Cong Duy** | `[ID]` | `@username3` | **Backend Developer** — REST API endpoints, prepared SQL queries, authentication, and OLTP performance testing. |
+| **Le Cong Duy** | `V202502713` | `@username3` | **Backend Developer** — REST API endpoints, prepared SQL queries, authentication, and OLTP performance testing. |
 
 ---
 
